@@ -53,5 +53,5 @@ Compiling can be done by the following commands:
 * `cd build`
 * `cmake ../`
 * `make`
-* `sudo make install`
+* `sudo make install`  (optional! dont use with catkin)
 
