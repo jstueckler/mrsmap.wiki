@@ -43,6 +43,7 @@ The source code has been tested on Ubuntu Linux 14.04 LTS Trusty Tahr and the fo
 `http://github.com/RainerKuemmerle/g2o`  
 Follow the instructions in the README.
 For compatibility reasons, please checkout rev 67d5fa7:
+
 `git clone http://github.com/RainerKuemmerle/g2o` 
 `cd g2o` 
 `git checkout 67d5fa7` 
