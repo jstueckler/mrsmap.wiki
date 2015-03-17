@@ -40,12 +40,12 @@ The source code has been tested on Ubuntu Linux 14.04 LTS Trusty Tahr and the fo
 **Ubuntu/Debian:** `sudo apt-get install libsuitesparse-dev`
 
 8. **G2O**   
-* `http://github.com/RainerKuemmerle/g2o`  
-* Follow the instructions in the README.
-* For compatibility reasons, please checkout rev 67d5fa7:
-* `git clone http://github.com/RainerKuemmerle/g2o`
-* `cd g2o`
-* `git checkout 67d5fa7`
+`http://github.com/RainerKuemmerle/g2o`  
+Follow the instructions in the README.
+For compatibility reasons, please checkout rev 67d5fa7:
+    `git clone http://github.com/RainerKuemmerle/g2o`
+    `cd g2o`
+    `git checkout 67d5fa7`
 
 9. **OctreeLib**  
 `https://github.com/ais-hilgert/octreelib.git`  
