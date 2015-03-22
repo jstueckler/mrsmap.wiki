@@ -42,7 +42,7 @@ The source code has been tested on Ubuntu Linux 14.04 LTS Trusty Tahr and the fo
 8. **G2O**   
 `http://github.com/RainerKuemmerle/g2o`  
 Follow the instructions in the README.
-For compatibility reasons, please checkout rev 67d5fa7:
+If you have trouble with compatibility of g2o, you can try out rev 67d5fa7:
 
     `git clone http://github.com/RainerKuemmerle/g2o`
 
