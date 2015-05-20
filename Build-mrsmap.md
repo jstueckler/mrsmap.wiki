@@ -51,7 +51,7 @@ If you have trouble with compatibility of g2o, you can try out rev 67d5fa7:
     `git checkout 67d5fa7`
 
 9. **OctreeLib**  
-`https://github.com/ais-hilgert/octreelib.git`  
+`https://github.com/jstueckler/octreelib.git`  
 Follow the instructions in the README.
 
 # Build
